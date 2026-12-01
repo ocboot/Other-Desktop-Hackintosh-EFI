@@ -1,0 +1,28 @@
+{
+  "repo": "Other-Desktop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "Other Desktop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Other Desktop (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "other"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/其它/HUAWEI MateStation B520",
+      "slug": "huawei-matestation-b520-efi",
+      "title_en": "HUAWEI MateStation B520",
+      "folder": "HUAWEI-MateStation-B520",
+      "version": "1.0.8"
+    }
+  ]
+}
