@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **HUAWEI MateStation B520** — [EFI Download](https://github.com/ocboot/Other-Desktop-Hackintosh-EFI/releases/download/latest/HUAWEI-MateStation-B520-EFI.7z) · [Details](https://ocboot.com/huawei-matestation-b520-efi/)
+- **HUAWEI MateStation B520** — [EFI Download](https://github.com/ocboot/Other-Desktop-Hackintosh-EFI/releases/download/latest/HUAWEI-MateStation-B520-EFI.7z) · [Details](https://ocboot.com/huawei-matestation-b520-hackintosh-efi/)
 
 ## Installation Guide
 
